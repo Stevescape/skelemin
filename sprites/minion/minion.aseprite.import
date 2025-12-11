@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://cbjwrpxhfbeeh"
+path="res://.godot/imported/minion.aseprite-ac48c5f4a6852e46af41916c333c526d.res"
+
+[deps]
+
+source_file="res://sprites/minion/minion.aseprite"
+dest_files=["res://.godot/imported/minion.aseprite-ac48c5f4a6852e46af41916c333c526d.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://beasyq2cy8pe"
+path="res://.godot/imported/marker-Sheet.aseprite-7acb0e72232968b1867e2b680c92e806.res"
+
+[deps]
+
+source_file="res://sprites/player/marker-Sheet.aseprite"
+dest_files=["res://.godot/imported/marker-Sheet.aseprite-7acb0e72232968b1867e2b680c92e806.res"]
+
+[params]
+

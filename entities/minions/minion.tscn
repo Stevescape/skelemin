@@ -1,0 +1,55 @@
+[gd_scene load_steps=4 format=4 uid="uid://co64h6ajl4atd"]
+
+[ext_resource type="Script" uid="uid://bahywvwknb1g8" path="res://scripts/minion/minions.gd" id="1_0rt21"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_4w6rp"]
+_data = PackedByteArray("AAADAAUAAAABAAAAIAAAACAAAACcAAAAUklGRpQAAABXRUJQVlA4TIcAAAAvH8AHEC+gqG0jpvz/RTduITg4agKgQQhMZ5iEsEdRADKQ/pnU8GVnj/kPAP7/dSmZhkiB44Z224YkPACfndwJT5CyQF2g7j+M4E/klGtE/yfA/tUE1wCkHFyBJ+y1L8/G2HjuO2gHRqXOgAussSxH205bKxffSq+wMLnCqtV8PBp5meJHZgIA")
+size_override = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4w6rp"]
+size = Vector2(12, 17)
+
+[node name="Minion" type="CharacterBody2D"]
+y_sort_enabled = true
+collision_layer = 4
+script = ExtResource("1_0rt21")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(2, -10)
+texture = SubResource("PortableCompressedTexture2D_4w6rp")
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "1.0",
+"slice": "",
+"source": "res://sprites/minion/minion.aseprite",
+"source_uid": 4862976566853545367
+}
+metadata/_aseprite_wizard_source_file_hash_ = "68be5741562439f095d329a72efb0ee9"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_4w6rp")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+avoidance_enabled = true
+radius = 5.0
+avoidance_layers = 4
+avoidance_mask = 14
+
+[connection signal="velocity_computed" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_velocity_computed"]

@@ -1,0 +1,92 @@
+[gd_scene load_steps=10 format=4 uid="uid://c6wnp5cut00yr"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_msr18"]
+_data = PackedByteArray("AAADAAUAAAABAAAAYAAAAGAAAAD8AAAAUklGRvQAAABXRUJQVlA4TOgAAAAvX8AXEBcw//M//wKCoudMD/gIcFzbjtu8T3wChKrvQT3dehUfrlJ6WtC4EJXe56eplznpIvqvyG3bhj6le/wCP1nOY+u5neHiEi7pkvoM0FCB0qeAhbLPtU8ADynvL/2el66LA5IoBmiXvUyooVAUsC+EH8IvxL8n/f78f33M/7q4hEu6pD6cRzR5bvFHynkkubhwDFCOToM19nmGDJM38n6m5wIkAeCA9NV9LsGmQbs7WVUrGkptqTWKeA26u1rjupuzfLQ2bzy+4IfwCxHvSb8//18f9L8uLhycR/zT48Iy5b2j+AMH")
+size_override = Vector2(96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h303s"]
+atlas = SubResource("PortableCompressedTexture2D_msr18")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_df7tj"]
+atlas = SubResource("PortableCompressedTexture2D_msr18")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0yvxu"]
+atlas = SubResource("PortableCompressedTexture2D_msr18")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wuegt"]
+atlas = SubResource("PortableCompressedTexture2D_msr18")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2xueh"]
+atlas = SubResource("PortableCompressedTexture2D_msr18")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2giw5"]
+atlas = SubResource("PortableCompressedTexture2D_msr18")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psa2w"]
+atlas = SubResource("PortableCompressedTexture2D_msr18")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ijjtb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h303s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_df7tj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0yvxu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wuegt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2xueh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2giw5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psa2w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h303s")
+}],
+"loop": false,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="Marker" type="AnimatedSprite2D"]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_ijjtb")
+frame = 7
+frame_progress = 1.0
+metadata/_aseprite_wizard_interface_config_ = {
+"animation_section": false,
+"layer_section": false,
+"output_section": false,
+"pending_changes": {},
+"slice_section": false
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://sprites/player/marker.aseprite",
+"source_uid": 7197446517713886812
+}
+metadata/_aseprite_wizard_source_file_hash_ = "59b0a7f8fe6f8deb7e3e7a0da4a9e385"
